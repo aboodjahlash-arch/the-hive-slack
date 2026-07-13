@@ -1,0 +1,9 @@
+/node_modules
+.DS_Store
+.env*
+!.env.sample
+
+# Local tooling / build artifacts
+/.tools
+/mcp/dist
+/hive-workspace

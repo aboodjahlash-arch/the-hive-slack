@@ -1,0 +1,39 @@
+{
+  "name": "the-hive",
+  "version": "1.0.0",
+  "description": "A Slack-native multi-agent swarm that builds software features end-to-end",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "check": "npx tsc -p tsconfig.check.json",
+    "build:mcp": "tsc -p mcp/tsconfig.json",
+    "start": "npm run build:mcp && node app.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "npx @biomejs/biome check .",
+    "lint:fix": "npx @biomejs/biome check --write ."
+  },
+  "author": "The Hive Team",
+  "license": "MIT",
+  "keywords": [
+    "slack",
+    "bolt",
+    "multi-agent",
+    "mcp",
+    "swarm"
+  ],
+  "dependencies": {
+    "@slack/bolt": "^4.7.3",
+    "dotenv": "~17.4.2",
+    "openai": "^6.45.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.2",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@slack/cli-hooks": "^1.3.3",
+    "@types/node": "^24.13.2",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.10",
+    "zod": "^4.4.3"
+  }
+}
